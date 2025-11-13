@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Services from "./components/Services";
 import Menu from "./components/Menu";
 import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 export default function App() {
   return (
@@ -37,6 +38,7 @@ export default function App() {
           className="py-16 sm:py-20 md:py-24 px-6 sm:px-10 md:px-16 bg-neutral-900"
         >
           <Contact />
+           <Footer />
         </section>
       </main>
     </div>
